@@ -1,0 +1,4 @@
+astra.example.com {
+    encode zstd gzip
+    reverse_proxy relay:8080
+}
